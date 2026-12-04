@@ -1,0 +1,7 @@
+name: my-love
+services:
+  backend:
+    build: .
+    init: true
+    ports:
+      - "127.0.0.1:4000:4000"
